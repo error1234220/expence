@@ -1,0 +1,6 @@
+
+{
+  "name": "Expense Tracker",
+  "description": "A user-friendly web application to track personal income and expenses, providing a clear overview of financial health. Users can add transactions, view a categorized list, and see a summary of their total income, expenses, and current balance. Data is saved locally in the browser.",
+  "requestFramePermissions": []
+}
